@@ -1,202 +1,184 @@
 <div align="center">
-  
-# ❤️✨ Ayushi Kumari - My Portfolio Website ✨❤️
 
-### 🚀 Frontend Engineer • MERN Stack Developer • Open Source Contributor
-
-
-[![🚀 Live Website](https://img.shields.io/badge/🚀%20Live%20Website-Visit%20Now-7F77DD?style=for-the-badge)](https://portfolio-ak-48.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-View%20Repo-181717?style=for-the-badge&logo=github)](https://github.com/ayushi48)
-
-
-
-<img src="https://img.shields.io/badge/⚡%20Modern%20Portfolio-7F77DD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/🎨%20Creative%20UI%2FUX-FF6B6B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/🌐%20Interactive%20Web%20Experiences-00C896?style=for-the-badge"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:EC4899,100:06B6D4&height=200&section=header&text=❤️%20Ayushi%20Kumari&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=My%20Portfolio%20Website%20%E2%9C%A8&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
 
 <br/>
 
-> ### 🌟 Designed to Impress. Engineered to Perform.
->
-> A professionally engineered personal portfolio web application showcasing technical expertise, project work, development journey, and immersive web experiences through modern frontend technologies.
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3000&pause=1000&color=EC4899&center=true&vCenter=true&width=650&lines=Frontend+Engineer+%E2%80%A2+MERN+Stack+Developer;Designed+to+Impress.+Engineered+to+Perform.;Built+with+React+%2B+Tailwind+%2B+Three.js" alt="Typing SVG" />
 
-<br/>
+<br/><br/>
 
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
-[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![EmailJS](https://img.shields.io/badge/EmailJS-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://www.emailjs.com/)
-[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+<a href="https://portfolio-ak-48.vercel.app/">
+  <img src="https://img.shields.io/badge/🚀_Live_Website-brightgreen?style=for-the-badge" />
+</a>
+<a href="https://github.com/ayushi48">
+  <img src="https://img.shields.io/badge/📦_GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/ayushi-kumari48/">
+  <img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,threejs,javascript,vercel&theme=dark" />
 
 </div>
 
 ---
 
-# 📌 Overview
+## 📌 Overview
 
-Ayushi Kumari's Portfolio is a technical narrative of her evolution as a developer — from mastering core programming fundamentals to building production-ready web applications, engaging in DSA and competitive programming, and crafting immersive 3D web experiences.
+**Ayushi Kumari's Portfolio** is a technical narrative of her evolution as a developer — from mastering core programming fundamentals to building production-ready web applications, engaging in DSA and competitive programming, and crafting immersive 3D web experiences.
 
-The website is built using modern frontend engineering practices, performance optimization techniques, and clean UI/UX architecture while enabling seamless communication through an integrated email system.
+Built using modern frontend engineering practices, performance optimization techniques, and clean UI/UX architecture, the site enables seamless communication through an integrated email system.
+
+> 🌟 **Designed to Impress. Engineered to Perform.**
 
 ---
 
-# 🛠️ Tech Stack
+## ✨ Core Features
+
+| 🎨 UI/UX & Design | 🧍 Developer Profile | 🛠️ Skills Showcase |
+|:---:|:---:|:---:|
+| Modern dark-themed interface | Professional introduction section | Role-based skill representation |
+| Gradient-based visual hierarchy | Technical expertise representation | MERN stack breakdown |
+| Smooth animations & micro-interactions | Career objectives & interests | Frontend & backend domains |
+| Mobile-first responsive design | Development journey & growth story | Consistent typography system |
+
+| 📂 Projects | 🧠 Problem Solving | 🌍 3D Graphics | ✉️ Contact |
+|:---:|:---:|:---:|:---:|
+| Interactive project cards | LeetCode — DSA | Three.js visual elements | EmailJS integration |
+| Tech stack display | GeeksforGeeks — CS fundamentals | Interactive animations | Direct email delivery |
+| Live demo & repo links | Competitive programming | Optimized rendering pipeline | Collaboration & networking |
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/THREE.JS-000000?style=for-the-badge&logo=three.js&logoColor=white" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/EMAILJS-FF6C37?style=for-the-badge&logo=maildotru&logoColor=white" />
+<img src="https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+
+</div>
 
 | Layer | Technology | Purpose |
-|---------|------------|---------|
-| ⚛️ Framework | React.js | Component-based frontend architecture |
-| 🎨 Styling | Tailwind CSS | Utility-first responsive design |
-| 🌐 3D Graphics | Three.js / React Three Fiber | Interactive 3D experiences |
-| ⚙️ Language | JavaScript (ES6+) | Application logic |
-| ✉️ Email Service | EmailJS | Contact form integration |
-| 🚀 Deployment | Vercel | CI/CD and hosting |
+|:--|:--|:--|
+| ⚛️ **Framework** | React.js | Component-based frontend architecture |
+| 🎨 **Styling** | Tailwind CSS | Utility-first responsive design |
+| 🌐 **3D Graphics** | Three.js / React Three Fiber | Interactive 3D experiences |
+| ⚙️ **Language** | JavaScript (ES6+) | Application logic |
+| ✉️ **Email Service** | EmailJS | Contact form integration |
+| 🚀 **Deployment** | Vercel | CI/CD and hosting |
 
 ---
 
-# ✨ Core Features
+## 🏗️ System Architecture
 
-## 🎨 UI/UX & Design System
+A component-driven frontend architecture — the site is fully client-rendered, with each section built as an isolated, reusable React component and the contact flow routed through EmailJS instead of a custom backend.
 
-- Modern dark-themed interface
-- Gradient-based visual hierarchy
-- Smooth animations and micro-interactions
-- Mobile-first responsive design
-- Consistent typography and spacing system
+```mermaid
+graph TB
+    subgraph CLIENT["🖥️ Client — React + Tailwind"]
+        HERO[Hero / Robot Panel] --> SECTIONS[Section Components]
+        SECTIONS --> ABOUT[About / Developer Profile]
+        SECTIONS --> SKILLS[Skills & Role Cards]
+        SECTIONS --> PROJECTS[Project Showcase]
+        SECTIONS --> DSA[Problem Solving Journey]
+        SECTIONS --> THREE[🌍 Three.js 3D Layer]
+        SECTIONS --> CONTACT[Contact Form]
+    end
 
----
+    subgraph SERVICES["✉️ External Services"]
+        EMAILJS[EmailJS API]
+    end
 
-## 🧍 Developer Profile & Experience
+    subgraph HOSTING["🚀 Deployment"]
+        VERCEL[Vercel CI/CD]
+    end
 
-- Professional introduction section
-- Technical expertise representation
-- Career objectives and interests
-- Development journey and growth story
-- Strong focus on frontend and MERN stack development
+    CONTACT -->|send message| EMAILJS
+    CLIENT -->|build & deploy| VERCEL
+```
 
----
+**Visitor Journey**
 
-## 🛠️ Skills & Role Representation
-
-| Role | Domain |
-|--------|--------|
-| 🖥️ MERN Stack Developer | Full-Stack Web Development |
-| 🎨 Frontend Engineer | React, Tailwind CSS, UI/UX |
-| ⚙️ Backend Engineer | Node.js, Express.js, MongoDB |
-| 📷 Photographer | Creative Visual Storytelling |
-
----
-
-## 📂 Project Showcase
-
-- Interactive project cards
-- Technology stack display
-- Live demo links
-- GitHub repository links
-- Project descriptions and implementation details
-- Real-world use case demonstrations
+```mermaid
+graph LR
+    A[🌐 Landing / Hero] --> B[🧍 About & Skills]
+    B --> C[📂 Project Showcase]
+    C --> D[🧠 DSA / Problem Solving]
+    D --> E[✉️ Contact Form]
+    E --> F[📬 Email Delivered via EmailJS]
+```
 
 ---
 
-## 🧠 Problem Solving Journey
+## 🎯 Objectives
 
-A dedicated section highlighting continuous learning and problem-solving experience.
-
-| Platform | Focus Area |
-|----------|------------|
-| 🟡 LeetCode | Data Structures & Algorithms |
-| 🟢 GeeksforGeeks | Core Computer Science |
-| 🏆 Competitive Programming | Problem Solving & Optimization |
-
----
-
-## 🌍 3D Graphics Experience
-
-- Three.js powered visual elements
-- Interactive animations
-- Optimized rendering pipelines
-- Enhanced engagement without compromising performance
-
----
-
-## ✉️ Contact & Communication
-
-Integrated contact system powered by EmailJS.
-
-```text
-✅ Technical Discussions
-✅ Collaboration Opportunities
-✅ Professional Networking
-✅ Project Feedback
-✅ Direct Email Delivery
-````
+- 🧠 Showcase technical expertise
+- 📂 Present projects professionally
+- 📈 Document development journey
+- 🤝 Enable networking opportunities
+- 🚀 Create a memorable digital presence
 
 ---
 
 ## ⚡ Performance & Engineering
 
-* Optimized asset loading
-* Scalable component architecture
-* Maintainable codebase
-* Accessibility-focused design
-* Smooth navigation experience
-* Fast page rendering
+- Optimized asset loading
+- Scalable component architecture
+- Maintainable codebase
+- Accessibility-focused design
+- Smooth navigation experience
+- Fast page rendering
 
 ---
 
-# 🎯 Objectives
+## 🌐 Live Demo
 
-* 🧠 Showcase technical expertise
-* 📂 Present projects professionally
-* 📈 Document development journey
-* 🤝 Enable networking opportunities
-* 🚀 Create a memorable digital presence
+🚀 https://portfolio-ak-48.vercel.app/
 
 ---
 
-# 🌐 Live Demo
+## 👩‍💻 Author
 
 <div align="center">
 
-### 🚀 https://portfolio-ak-48.vercel.app/
+### Ayushi Kumari
 
-</div>
-
----
-
-# 👩‍💻 Author
-
-<div align="center">
-
-<img src="https://avatars.githubusercontent.com/ayushi48" width="100" alt="Ayushi Kumari"/>
-
-## Ayushi Kumari
-
-*MERN Stack Developer • Frontend Engineer • Open Source Contributor*
+**MERN Stack Developer · Frontend Engineer · Open Source Contributor**
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-ayushi48-181717?style=for-the-badge\&logo=github)](https://github.com/ayushi48)
+<a href="https://github.com/ayushi48">
+<img src="https://img.shields.io/badge/GitHub-ayushi48-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/ayushi-kumari48/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://portfolio-ak-48.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ayushi--kumari48-0A66C2?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/ayushi-kumari48/)
+<br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--ak--48.vercel.app-7F77DD?style=for-the-badge\&logo=vercel)](https://portfolio-ak-48.vercel.app/)
+📄 Licensed under the **MIT License**
+
+⭐ **If you like this project, consider giving it a star!**
+
+Built with ❤️ by **Ayushi Kumari**
 
 </div>
-
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
 
 ---
 
 <div align="center">
 
-### ⭐ If you like this project, consider giving it a star.
-
-Built with ❤️ by Ayushi Kumari
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:EC4899,100:7C3AED&height=100&section=footer" width="100%"/>
 
 </div>
-```
