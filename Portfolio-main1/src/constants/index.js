@@ -39,6 +39,12 @@ import portfolioProfile from "../assets/portfolio/profile.jpg";
 import portfolioExperience from "../assets/portfolio/experience.jpg";
 import portfolioProjects from "../assets/portfolio/projects.jpg";
 import fullstack from "../assets/fullstack.svg";
+import aiIcon from "../assets/ai.svg";
+import deepLearningIcon from "../assets/deeplearning.svg";
+import express from "../assets/tech/express.svg";
+import mysql from "../assets/tech/mysql.svg";
+import redis from "../assets/tech/redis.svg";
+import sql from "../assets/tech/sql.svg";
 import projectChatting from "../assets/projects/chatting.jpg";
 import projectSnapgram from "../assets/projects/snapgram.svg";
 import projectTodo from "../assets/projects/todo.jpg";
@@ -91,18 +97,22 @@ const services = [
   },
   {
     title: "AI / ML Engineer",
-    icon: backend,
+    icon: aiIcon,
     badge: "Python, TensorFlow, PyTorch",
   },
   {
     title: "Deep Learning Developer",
-    icon: backend,
+    icon: deepLearningIcon,
     badge: "Python, Keras, OpenCV",
   },
 ];
   
 
 const technologies = [
+  {
+    name: "C",
+    icon: c,
+  },
   {
     name: "HTML",
     icon: html,
@@ -128,6 +138,10 @@ const technologies = [
     icon: nodejs,
   },
   {
+    name: "Express.js",
+    icon: express,
+  },
+  {
     name: "Three JS",
     icon: threejs,
     mobileIcon: threejsmobile,
@@ -143,6 +157,18 @@ const technologies = [
 ];
 
 const cloud = [
+  {
+    name: "MySQL",
+    icon: mysql,
+  },
+  {
+    name: "SQL",
+    icon: sql,
+  },
+  {
+    name: "Redis",
+    icon: redis,
+  },
   {
     name: "MongoDB",
     icon: mongodb,
@@ -193,6 +219,7 @@ const CodingProfile = [
     achievements: [
       {
         problem: "668",
+        activeDays: "321",
       },
     ],
   },
@@ -401,6 +428,30 @@ const Achievements = [
 // ];
 
 
+
+// Hackathons and roles, shown as text cards under the achievements.
+const highlights = [
+  {
+    name: "Smart India Hackathon",
+    tag: "Top 5",
+    description: "Ranked in the top 5 among 50+ teams in the internal round at BIT Mesra.",
+  },
+  {
+    name: "Flipper Hackathon 28.1",
+    tag: "Hackathon",
+    description: "Built a full-stack web app during the hackathon.",
+  },
+  {
+    name: "Technical Member, GDSC BIT Mesra",
+    tag: "Oct 2024 – Present",
+    description: "Ran Cloud and AI workshops for 250+ students and boosted turnout by 30%.",
+  },
+  {
+    name: "Content Coordinator, SDS BIT Mesra",
+    tag: "Jan 2025 – Present",
+    description: "Led AI/ML outreach for 300+ students and raised participation by 25%.",
+  },
+];
 
 const projects = [
 
@@ -846,4 +897,4 @@ const educationData = [
   },
 ];
 
-export { services, technologies, experiences, CodingProfile, MyclickPhoto, projects, Achievements, cloud ,educationData,certificationsData};
+export { highlights, services, technologies, experiences, CodingProfile, MyclickPhoto, projects, Achievements, cloud ,educationData,certificationsData};

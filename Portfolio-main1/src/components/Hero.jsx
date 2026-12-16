@@ -764,7 +764,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Download } from "lucide-react";
 import Typed from "typed.js";
-import workspaceImg from "../assets/aaa.png";
+import workspaceImg from "../assets/portrait.jpg";
 import { javascript, mongodb, nodejs, reactjs, tailwind, threejs } from "../assets";
 import { profile } from "../constants/site";
 import { SocialLinks } from "./ui";

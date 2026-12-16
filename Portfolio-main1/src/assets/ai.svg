@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#1b1d3a" stroke="#b58cff" stroke-width="2"/>
+  <rect x="19" y="19" width="26" height="26" rx="6" stroke="#22d3ee" stroke-width="3"/>
+  <path d="M26 11v8M38 11v8M26 45v8M38 45v8M11 26h8M11 38h8M45 26h8M45 38h8" stroke="#ff9ec7" stroke-width="3"/>
+  <text x="32" y="37" font-family="Arial" font-size="13" font-weight="700" text-anchor="middle" fill="#ffd76a">AI</text>
+</svg>

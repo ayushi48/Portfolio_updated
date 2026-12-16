@@ -4,7 +4,7 @@ import { Braces, ChevronDown, FileCode2, GitBranch } from "lucide-react";
 import { SectionWrapper } from "../hoc";
 import {
   Achievements, CodingProfile, certificationsData, cloud, educationData,
-  experiences, features, profile, projects, services, technologies,
+  experiences, features, highlights, profile, projects, services, technologies,
 } from "../constants";
 import { Reveal, SectionHeading } from "./ui";
 
@@ -62,9 +62,12 @@ const FILES = [
   {
     name: "achievements.js",
     variable: "achievements",
-    data: Achievements.map(({ name, description, date }) => ({
-      name, title: description.split(":")[0].trim(), date,
-    })),
+    data: [
+      ...Achievements.map(({ name, description, date }) => ({
+        name, title: description.split(":")[0].trim(), date,
+      })),
+      ...highlights.map(({ name, description }) => ({ name, details: description })),
+    ],
   },
   {
     name: "coding.js",

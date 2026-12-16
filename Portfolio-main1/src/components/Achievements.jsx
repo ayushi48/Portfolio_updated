@@ -1,5 +1,5 @@
 import { SectionWrapper } from "../hoc";
-import { Achievements as achievementList } from "../constants";
+import { Achievements as achievementList, highlights } from "../constants";
 import Carousel from "./Carousel";
 import { GlassCard, Reveal, SectionHeading, Tag } from "./ui";
 
@@ -23,6 +23,19 @@ const AchievementsSection = () => (
       {achievementList.map((achievement, i) => (
         <Reveal key={`${achievement.name}-${i}`} delay={i * 0.08} className="h-full">
           <AchievementCard {...achievement} />
+        </Reveal>
+      ))}
+    </div>
+
+    <SectionHeading title="Hackathons & Leadership" level={3} className="mt-12" />
+    <div className="mt-6 grid auto-rows-fr grid-cols-1 gap-5 sm:grid-cols-2">
+      {highlights.map((highlight, i) => (
+        <Reveal key={highlight.name} delay={(i % 2) * 0.08} className="h-full">
+          <GlassCard className="h-full p-5 sm:p-6">
+            <Tag color="var(--gold)">{highlight.tag}</Tag>
+            <h4 className="mt-3 font-display text-[17px] font-bold leading-snug text-white">{highlight.name}</h4>
+            <p className="mt-2 text-[14px] leading-[1.7] text-muted">{highlight.description}</p>
+          </GlassCard>
         </Reveal>
       ))}
     </div>

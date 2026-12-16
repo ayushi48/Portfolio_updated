@@ -11,6 +11,16 @@ const PLATFORM_COLORS = {
   CodeChef: "#e0b394",
 };
 
+/* One tile per number a platform has. */
+const toStats = (achievements) =>
+  achievements.flatMap(({ problem, activeDays, Rank }) =>
+    [
+      problem && { value: problem, label: "Problems solved" },
+      activeDays && { value: activeDays, label: "Active days" },
+      Rank && { value: parseInt(Rank, 10), label: Rank.replace(/^\d+\s*\(|\)$/g, "") },
+    ].filter(Boolean)
+  );
+
 const ProfileCard = ({ name, username, link, image, achievements = [] }) => (
   <GlassCard className="flex h-full flex-col">
     <div className="card-strip">
@@ -34,22 +44,18 @@ const ProfileCard = ({ name, username, link, image, achievements = [] }) => (
           {username && <p className="truncate font-mono text-[13px] text-muted">@{username}</p>}
         </div>
       </div>
-      {achievements.map((item, idx) => (
-        <div key={idx} className="grid grid-cols-2 gap-2">
-          {item.problem && (
-            <div className="stat-tile">
-              <p className="font-display text-[20px] font-bold text-yellow-200">{item.problem}</p>
-              <p className="text-[12px] text-violet-200/75">Problems solved</p>
-            </div>
-          )}
-          {item.Rank && (
-            <div className="stat-tile">
-              <p className="font-display text-[20px] font-bold text-yellow-200">{parseInt(item.Rank, 10)}</p>
-              <p className="text-[12px] capitalize text-violet-200/75">{item.Rank.replace(/^\d+\s*\(|\)$/g, "")}</p>
-            </div>
-          )}
-        </div>
-      ))}
+      <div className="mt-auto grid grid-cols-2 gap-3">
+        {toStats(achievements).map((stat, _, stats) => (
+          <div
+            key={stat.label}
+            className={`coding-stat ${stats.length === 1 ? "col-span-2" : ""}`}
+            style={{ "--accent": PLATFORM_COLORS[name] }}
+          >
+            <p className="coding-stat__value">{stat.value}</p>
+            <p className="coding-stat__label">{stat.label}</p>
+          </div>
+        ))}
+      </div>
     </div>
   </GlassCard>
 );

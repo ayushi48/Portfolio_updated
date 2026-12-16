@@ -77,7 +77,7 @@ const About = () => (
       <Reveal delay={0.15} className="hidden lg:block">
         <div className="rounded-[26px] p-[3px] shadow-[0_0_50px_rgba(145,94,255,0.45)]" style={{ background: "var(--grad-brand)" }}>
           <img
-            src="https://res.cloudinary.com/dyjgl5yrr/image/upload/v1766236807/Gemini_Generated_Image_3yjw2g3yjw2g3yjw_aizvis.png"
+            src="https://res.cloudinary.com/dyjgl5yrr/image/upload/f_auto,q_auto,w_700/v1766236807/Gemini_Generated_Image_3yjw2g3yjw2g3yjw_aizvis.png"
             alt="Portrait of Ayushi"
             className="w-full select-none rounded-[23px] object-cover"
           />
