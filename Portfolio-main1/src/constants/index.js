@@ -768,6 +768,26 @@ const projects = [
 
 const certificationsData = [
   {
+    id: "ardent",
+    platform: "ARDENT SOFTWARE",
+    issuer: "ACADEMY OF SKILL DEVELOPMENT",
+    title: "Industrial Internship — Full Stack Web Development using MERN Stack",
+    topics: ["MERN Stack", "E-Commerce Platform", "10 Weeks"],
+    date: "2026",
+    file: "/certificates/ardent-internship.pdf",
+    icon: "💼",
+  },
+  {
+    id: "sipar",
+    platform: "BIT MESRA",
+    issuer: "DEPT. OF ECE",
+    title: "Summer Internship Program for Advanced Research (BIT-SIPAR 2026)",
+    topics: ["Advanced Research", "Electronics & Communication", "Internship"],
+    date: "2026",
+    file: "/certificates/bit-sipar-internship.pdf",
+    icon: "🔬",
+  },
+  {
     id: 1,
     platform: "ALGOUNIVERSITY",
     issuer: "MANAS KUMAR VERMA",

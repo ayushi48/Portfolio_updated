@@ -5,7 +5,7 @@ import { SectionWrapper } from "../hoc";
 import { GlassCard, Reveal, SectionHeading, Tag } from "./ui";
 
 const CertCard = ({ cert }) => (
-  <GlassCard className="p-5 sm:p-6">
+  <GlassCard className="flex h-full flex-col justify-center p-5 sm:p-6">
     <div className="flex flex-wrap items-center gap-4">
       <span className="text-[34px] leading-none" aria-hidden="true">{cert.icon}</span>
 
@@ -33,7 +33,7 @@ const CertCard = ({ cert }) => (
 const Certifications = () => (
   <>
     <SectionHeading eyebrow="Always learning" title="Certifications" />
-    <div className="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-2">
+    <div className="mt-8 grid grid-cols-1 gap-5 lg:auto-rows-fr lg:grid-cols-2">
       {certificationsData.map((cert, i) => (
         <Reveal key={cert.id} delay={i * 0.08} className="h-full">
           <CertCard cert={cert} />
