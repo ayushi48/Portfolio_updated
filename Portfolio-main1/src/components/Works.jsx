@@ -5,8 +5,6 @@ import { features, projects } from "../constants";
 import Carousel from "./Carousel";
 import { GlassCard, Reveal, SectionHeading, Tag } from "./ui";
 
-const CATEGORY_LABELS = ["AI PLATFORM", "FULL STACK", "E-COMMERCE", "PORTFOLIO", "WEB APP"];
-
 const TAG_COLORS = {
   "blue-text-gradient": "#7dd3fc",
   "green-text-gradient": "#6ee7b7",
@@ -37,9 +35,11 @@ const ProjectCard = ({ name, description, tags, item, link, source_code_link, st
 
     <div className="card-strip">
       <Tag color={status ? "var(--green)" : "var(--gold)"}>{status ? "Completed" : "Ongoing"}</Tag>
-      <a href={link} target="_blank" rel="noopener noreferrer" className="btn-small">
-        Live demo <ExternalLink size={13} aria-hidden="true" />
-      </a>
+      {link && (
+        <a href={link} target="_blank" rel="noopener noreferrer" className="btn-small">
+          Live demo <ExternalLink size={13} aria-hidden="true" />
+        </a>
+      )}
     </div>
 
     <div className="flex flex-1 flex-col gap-3 p-5">
@@ -58,7 +58,7 @@ const ProjectGrid = ({ list }) => (
   <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
     {list.map((project, i) => (
       <Reveal key={`${project.name}-${i}`} delay={(i % 3) * 0.08} className="h-full">
-        <ProjectCard category={project.category ?? CATEGORY_LABELS[i] ?? "PROJECT"} {...project} />
+        <ProjectCard category={project.category ?? "PROJECT"} {...project} />
       </Reveal>
     ))}
   </div>

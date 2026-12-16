@@ -39,6 +39,11 @@ import portfolioProfile from "../assets/portfolio/profile.jpg";
 import portfolioExperience from "../assets/portfolio/experience.jpg";
 import portfolioProjects from "../assets/portfolio/projects.jpg";
 import fullstack from "../assets/fullstack.svg";
+import projectChatting from "../assets/projects/chatting.jpg";
+import projectSnapgram from "../assets/projects/snapgram.svg";
+import projectTodo from "../assets/projects/todo.jpg";
+import projectPassword from "../assets/projects/password.jpg";
+import projectComingSoon from "../assets/projects/comingsoon.jpg";
 import { sectionConfig } from "./site";
 
 export * from "./site";
@@ -399,18 +404,72 @@ const Achievements = [
 
 const projects = [
 
-  // ── Web Dev Projects ──────────────────────────────────────
+  // ── Web Dev Projects ── largest and most complete first ──
 
   // 1
   {
+    name: "Smart Wear Aesthetics",
+    type: "web",
+    category: "E-COMMERCE",
+    description:
+      "Full-stack MERN e-commerce platform with JWT authentication, a role-based admin dashboard, PayPal checkout, Cloudinary image uploads, and product and order management.",
+    tags: [
+      { name: "React", color: "blue-text-gradient" },
+      { name: "Node.js", color: "green-text-gradient" },
+      { name: "MongoDB", color: "pink-text-gradient" },
+      { name: "Redux", color: "yellow-text-gradient" },
+      { name: "PayPal", color: "orange-text-gradient" },
+    ],
+    link: "https://smart-wear-aesthetics.vercel.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788080/Screenshot_2025-07-29_164512_ktl9ej.png" },
+      { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788079/Screenshot_2025-07-29_164538_ekcpdu.png" },
+      { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164600_h3v6uk.png" },
+      { id: 4, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164617_vm3boi.png" },
+      { id: 5, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164854_uggkge.png" },
+      { id: 6, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164812_og8ves.png" },
+    ],
+    source_code_link: "https://github.com/ayushi48/Smart_Wear_Aesthetics",
+  },
+
+  // 2
+  {
+    name: "AlgoLeague",
+    type: "web",
+    category: "FULL STACK",
+    description:
+      "Online judge platform where users solve problems and run code in multiple languages through Judge0, with JWT authentication, role-based access, Redis sessions and submission tracking.",
+    tags: [
+      { name: "React", color: "blue-text-gradient" },
+      { name: "Node.js", color: "green-text-gradient" },
+      { name: "MongoDB", color: "pink-text-gradient" },
+      { name: "Redis", color: "yellow-text-gradient" },
+      { name: "Judge0", color: "orange-text-gradient" },
+    ],
+    link: "https://algo-league1.vercel.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161554_enr9uk.png" },
+      { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786383/Screenshot_2025-07-29_161517_ezzkzu.png" },
+      { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161622_hou4bo.png" },
+    ],
+    source_code_link: "https://github.com/ayushi48/AlgoLeague1",
+  },
+
+  // 3
+  {
     name: "LogixAI",
     type: "web",
+    category: "AI PLATFORM",
     description:
-      "AI-powered web platform with a ChatGPT-style conversational assistant, a drag-and-drop website builder that outputs production-ready HTML/CSS/JS, and intelligent image tools for format conversion and background removal — all backed by secure API integration and optimised data pipelines.",
+      "AI productivity platform with a Gemini-powered chat assistant, an AI website builder, image format conversion and background removal in one workspace.",
     tags: [
-      { name: "HTML",     color: "blue-text-gradient"  },
-      { name: "React",    color: "green-text-gradient" },
-      { name: "Tailwind", color: "pink-text-gradient"  },
+      { name: "React", color: "blue-text-gradient" },
+      { name: "Node.js", color: "green-text-gradient" },
+      { name: "MongoDB", color: "pink-text-gradient" },
+      { name: "Redis", color: "yellow-text-gradient" },
+      { name: "Gemini AI", color: "orange-text-gradient" },
     ],
     link: "https://logixai-two.vercel.app/",
     status: "",
@@ -425,62 +484,59 @@ const projects = [
     source_code_link: "https://github.com/ayushi48/Logixai",
   },
 
-  // 2
-  {
-    name: "ALGOARENA",
-    type: "web",
-    description:
-      "Full-stack competitive coding platform with JWT-based auth and RBAC for admin/user roles. Admins manage problems end-to-end; users write, execute, and submit code via Judge0 API. Features an AI support chatbot, Stripe-powered premium gating, and real-time submission evaluation.",
-    tags: [
-      { name: "HTML",    color: "blue-text-gradient"   },
-      { name: "TAILWIND",color: "green-text-gradient"  },
-      { name: "REACT",   color: "yellow-text-gradient" },
-    ],
-    link: "https://algo-league1.vercel.app/",
-    status: "complete",
-    item: [
-      { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161554_enr9uk.png" },
-      { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786383/Screenshot_2025-07-29_161517_ezzkzu.png" },
-      { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161622_hou4bo.png" },
-    ],
-    source_code_link: "https://github.com/ayushi48/AlgoLeague1",
-  },
-
-  // 3
-  {
-    name: "Stylish-Wear-Aesthetics",
-    type: "web",
-    description:
-      "Production-grade e-commerce platform with JWT + cookie-based auth and RBAC. Separate admin and user dashboards support live product creation, updates, and inventory management — wrapped in a fully responsive, performance-optimised UI with protected routes throughout.",
-    tags: [
-      { name: "HTML",    color: "blue-text-gradient"   },
-      { name: "TAILWIND",color: "green-text-gradient"  },
-      { name: "REACT",   color: "yellow-text-gradient" },
-    ],
-    link: "https://swa-shopping.vercel.app/",
-    status: "complete",
-    item: [
-      { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788080/Screenshot_2025-07-29_164512_ktl9ej.png" },
-      { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788079/Screenshot_2025-07-29_164538_ekcpdu.png" },
-      { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164600_h3v6uk.png" },
-      { id: 4, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164617_vm3boi.png" },
-      { id: 5, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164854_uggkge.png" },
-      { id: 6, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164812_og8ves.png" },
-    ],
-    source_code_link: "https://github.com/ayushi48/Stylish_Wear_Aesthetics",
-  },
-
   // 4
+  {
+    name: "Chatting",
+    type: "web",
+    category: "REAL-TIME",
+    description:
+      "Real-time chat application with Socket.io messaging, live online and offline presence, JWT authentication and a responsive React interface.",
+    tags: [
+      { name: "React", color: "blue-text-gradient" },
+      { name: "Node.js", color: "green-text-gradient" },
+      { name: "Socket.io", color: "pink-text-gradient" },
+      { name: "MongoDB", color: "yellow-text-gradient" },
+    ],
+    link: "https://chatting-1h4p.vercel.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: projectChatting },
+    ],
+    source_code_link: "https://github.com/ayushi48/Chatting",
+  },
+
+  // 5
+  {
+    name: "Snapgram",
+    type: "web",
+    category: "SOCIAL MEDIA",
+    description:
+      "Social media platform with user authentication, post creation, image uploads and social interactions, built with React, TypeScript and Appwrite.",
+    tags: [
+      { name: "React", color: "blue-text-gradient" },
+      { name: "TypeScript", color: "green-text-gradient" },
+      { name: "Appwrite", color: "pink-text-gradient" },
+      { name: "Tailwind", color: "yellow-text-gradient" },
+    ],
+    link: "",
+    status: "complete",
+    item: [
+      { id: 1, img: projectSnapgram },
+    ],
+    source_code_link: "https://github.com/ayushi48/snapgram",
+  },
+
+  // 6
   {
     name: "PORTFOLIO WEBSITE",
     type: "web",
+    category: "PORTFOLIO",
     description:
-      "Responsive personal portfolio built with React and Tailwind CSS, featuring reusable component architecture, optimised performance, and cross-browser compatibility. Integrates interactive 3D visuals via Three.js to demonstrate advanced frontend capability.",
+      "This website: a responsive React and Tailwind CSS portfolio with a code-editor style developer profile and interactive 3D visuals built with Three.js.",
     tags: [
-      { name: "HTML",    color: "blue-text-gradient"  },
-      { name: "TAILWIND",color: "green-text-gradient" },
-      { name: "THREE JS",color: "pink-text-gradient"  },
-      { name: "REACT",   color: "orange-text-gradient"},
+      { name: "React", color: "blue-text-gradient" },
+      { name: "Tailwind", color: "green-text-gradient" },
+      { name: "Three.js", color: "pink-text-gradient" },
     ],
     link: "https://ayushikumari.me/",
     status: "complete",
@@ -493,16 +549,37 @@ const projects = [
     source_code_link: "https://github.com/ayushi48/Portfolio_updated",
   },
 
-  // 5
+  // 7
+  {
+    name: "To-Do List",
+    type: "web",
+    category: "PRODUCTIVITY",
+    description:
+      "Productivity dashboard with task priorities, a calendar, reminders, a focus timer and themes, with all data saved in the browser.",
+    tags: [
+      { name: "React", color: "blue-text-gradient" },
+      { name: "Redux", color: "green-text-gradient" },
+      { name: "Tailwind", color: "pink-text-gradient" },
+    ],
+    link: "https://to-do-listbyak.vercel.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: projectTodo },
+    ],
+    source_code_link: "https://github.com/ayushi48/To-Do-List",
+  },
+
+  // 8
   {
     name: "Weather Website",
     type: "web",
+    category: "WEB APP",
     description:
-      "Real-time weather app powered by the OpenWeatherMap API, displaying live temperature, humidity, and wind data with city-based search. Uses React state-driven rendering, conditional weather icons, and Tailwind CSS for a responsive, device-agnostic layout.",
+      "Weather dashboard with city search, live conditions, hourly temperature charts, wind, rain and UV details, and a 7-day forecast.",
     tags: [
-      { name: "HTML",       color: "blue-text-gradient"  },
-      { name: "CSS",        color: "green-text-gradient" },
-      { name: "JAVASCRIPT", color: "pink-text-gradient"  },
+      { name: "HTML", color: "blue-text-gradient" },
+      { name: "CSS", color: "green-text-gradient" },
+      { name: "JavaScript", color: "pink-text-gradient" },
     ],
     link: "https://weather-web-sk.vercel.app/",
     status: "complete",
@@ -511,6 +588,45 @@ const projects = [
       { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783809/weather2_tdszgv.png" },
     ],
     source_code_link: "https://github.com/ayushi48/weather_website",
+  },
+
+  // 9
+  {
+    name: "Password Generator",
+    type: "web",
+    category: "UTILITY",
+    description:
+      "Client-side password generator with length and character controls, a strength indicator, history and one-click copy.",
+    tags: [
+      { name: "HTML", color: "blue-text-gradient" },
+      { name: "CSS", color: "green-text-gradient" },
+      { name: "JavaScript", color: "pink-text-gradient" },
+    ],
+    link: "https://password-generator-by-ayushi.netlify.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: projectPassword },
+    ],
+    source_code_link: "https://github.com/ayushi48/Password-genertor-by-ak",
+  },
+
+  // 10
+  {
+    name: "Project Coming Soon",
+    type: "web",
+    category: "LANDING PAGE",
+    description:
+      "Animated launch page for an AI platform, with animated typography, a countdown timer and a project preview carousel.",
+    tags: [
+      { name: "React", color: "blue-text-gradient" },
+      { name: "Typed.js", color: "green-text-gradient" },
+    ],
+    link: "https://projectcomingsoon-sigma.vercel.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: projectComingSoon },
+    ],
+    source_code_link: "https://github.com/ayushi48/projectcomingsoon",
   },
 
   // ── AI / ML / DL Projects ─────────────────────────────────
