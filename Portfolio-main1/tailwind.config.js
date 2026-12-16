@@ -72,6 +72,7 @@ export default {
         "black-100": "#100d25",
         "black-200": "#090325",
         "white-100": "#f3f3f3",
+        muted: "#c3bcdd",
       },
       zIndex: {
         "-10": "-10",
@@ -79,7 +80,8 @@ export default {
       fontFamily: {
         sans: ["Inter", "sans-serif"],
         serif: ["Merriweather", "serif"],
-        mono: ["Courier New", "monospace"],
+        display: ["Syne", "Poppins", "sans-serif"],
+        mono: ["JetBrains Mono", "Consolas", "monospace"],
       },
       boxShadow: {
         card: "0px 35px 120px -15px #211e35",

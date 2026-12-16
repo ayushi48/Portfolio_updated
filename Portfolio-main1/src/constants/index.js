@@ -1,502 +1,4 @@
-// import {
-//   mobile,
-//   backend,
-//   creator,
-//   web,
 
-//   javascript,
-//   html,
-//   css,
-//   reactjs,
-//   redux,
-//   tailwind,
-//   nodejs,
-//   mongodb,
-//   git,
-//   c,
-//   cpp,
-//   python,
-//   threejs,
-//   threejsmobile,
-//   aws,
-//   logo_sk,
-
-//   codeforce,
-//   codechef,
-//   geeksforgeeks,
-//   leetcode,
-//   colelio,
-
-//   firstphoto
-
-// } from "../assets";
-
-// export const navLinks = [
-//   {
-//     id: "about",
-//     title: "About",
-//   },
-//  {
-//     id: "education",
-//     title: "Education",
-//   },
-//   {
-//     id: "experience",
-//     title: "Experience",
-//   },
-//     {
-//     id: "tech",
-//     title: "Skills",
-//   },
-//   {
-//     id: "work",
-//     title: "Project",
-//   },
-//      {
-//     id: "certifications",
-//     title: "Certifications",
-//   },
-//   {
-//     id: "contact",
-//     title: "Contact",
-//   },
-// ];
-
-// const services = [
-//   {
-//     title: " MERN Stack Developer",
-//     icon: web,
-//   },
-//   {
-//     title: "Frontend Developer",
-//     icon: mobile,
-//   },
-//   {
-//     title: "Backend Developer",
-//     icon: backend,
-//   },
-// ];
-
-
-// const technologies = [
-//   {
-//     name: "HTML",
-//     icon: html,
-//   },
-//   {
-//     name: "CSS",
-//     icon: css,
-//   },
-//   {
-//     name: "JavaScript",
-//     icon: javascript,
-//   },
-//   {
-//     name: "React JS",
-//     icon: reactjs,
-//   },
-//   {
-//     name: "Tailwind CSS",
-//     icon: tailwind,
-//   },
-//   {
-//     name: "Node JS",
-//     icon: nodejs,
-//   },
-//   {
-//     name: "Three JS",
-//     icon: threejs,
-//     mobileIcon: threejsmobile,
-//   },
-
-//   {
-//     name: "c++",
-//     icon: cpp,
-//   },
-//   {
-//     name: "python",
-//     icon: python,
-//   },
-// ];
-
-
-
-// const cloud = [
-//   {
-//     name: "MongoDB",
-//     icon: mongodb,
-//   },
-//   {
-//     name: "Redux Toolkit",
-//     icon: redux,
-//   },
-//   {
-//     name: "Git /GitHub",
-//     icon: git,
-//   },
-// ];
-
-
-
-
-// const experiences = [
-//   {
-//     title: "looking forward to my first industry internship ",
-//     company_name: "",
-//     icon: logo_sk,
-//     iconBg: "#383E56",
-//     date: "Present",
-//     points: [
-//       "Although I haven’t had a formal internship yet, I have been actively working on real-world projects to strengthen my development skills. From building responsive user interfaces to developing full-stack applications using React, Node.js, and MongoDB, I am continuously preparing myself to contribute effectively to a team. I am eager and open to internship opportunities where I can learn, grow, and build impactful solutions."],
-//   },
-//   // {
-//   //   title: "r",
-//   //   company_name: "shubham company",
-//   //   icon: logo_sk,
-//   //   iconBg: "#383E56",
-//   //   date: "March 2020 - April 2021",
-//   //   points: [ "hwfh w4f g3  fg34 g 4thg 4h5t g45 g45g4 5g4 5g 45g4t5  h544 5h 56h 53h 45 h5 h 5yh "],
-//   // },
-// ];
-
-
-
-
-
-
-
-
-
-
-// const CodingProfile = [
-//   {
-//     name: "Codolio",
-//     username: "ayushi48",
-//     link: "https://codolio.com/profile/ayushi48",
-//     image: colelio,
-//     achievements: [
-//       {
-//         // Rank: "",
-//         problem: "350",
-//       },
-
-//     ],
-//   },
-//   {
-//     name: "GeeksForGeeks",
-//     username: "ayushi48",
-//     link: "https://www.geeksforgeeks.org/profile/ayushi48",
-//     image: geeksforgeeks,
-//     achievements: [
-//       {
-//         Rank: "188(Institute Rank)",
-//         problem: "120",
-//       },
-//     ],
-//   },
-//   {
-//     name: "LeetCode",
-//     username: "ayushikr2004",
-//     link: "https://leetcode.com/u/ayushi48/",
-//     image: leetcode,
-//     achievements: [
-//       {
-//         Rank: "1493(contest rating)",
-//         problem: "86",
-//       },
-//     ],
-//   },
-
-
-
-// ]
-
-
-// const MyclickPhoto = [
-//   {
-//     date: "12/05/2023",
-//     place: "balachadi",
-//     image: "https://res.cloudinary.com/dejblby8o/image/upload/v1753784466/IMG_20230208_080628_yssife.jpg",
-//   },
-// ]
-
-
-// const Achievements = [
-//   {
-//     name: "GSSoC 25",
-//     description: " Technical Contributor – GSSoC’25:Selected as a Technical Contributor for a nationally recognized open-source program, actively onboarding to large-scale projects, understanding codebases, workflows, and contribution guidelines while preparing to contribute using Git/GitHub and industry-standard development practices.",
-//     date: "29/01/2025",
-//     items: [
-//       {
-//         id: 1,
-//         img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767102764/gssoc_xjzkgj.png",
-//       },
-//     ],
-//   },
-
-
-
-//   {
-//     name: "Academic Excellence",
-//     description: " Class 12th School Topper: Achieved School Topper distinction by consistently ranking #1 at the school level, demonstrating strong academic performance, analytical thinking, and problem-solving skills across core subjects, along with discipline, effective time management, and a results-driven learning approach that built a solid foundation in logical reasoning and quantitative analysis for long-term technical proficiency.",
-//     date: "24/04/2022",
-//     items: [
-//       {
-//         id: 1,
-//         img: "https://res.cloudinary.com/dyjgl5yrr/image/upload/v1766053163/12TH_pos5gq.jpg",
-//       },
-//       {
-//         id: 2,
-//         img: "https://res.cloudinary.com/dyjgl5yrr/image/upload/v1766053127/12_npwust.jpg",
-//       },
-//     ],
-//   },
-
-//   {
-//     name: "Academic Excellence",
-//     description: " Class 10 School Topper: Secured School Topper distinction in Class 10 by consistently achieving top academic performance, demonstrating strong analytical thinking, problem-solving ability, and conceptual clarity across core subjects, while exhibiting discipline, time management, and a structured learning approach that built a strong foundation for advanced technical and engineering studies",
-//     date: "24/04/2020",
-//     items: [
-//       {
-//         id: 1,
-//         img: "https://res.cloudinary.com/dyjgl5yrr/image/upload/v1766053094/TENTH_dglyp9.jpg",
-//       },
-//     ],
-//   },
-
-// ];
-
-
-
-
-
-
-
-
-
-// const projects = [
-//   //  1
-//   {
-//     name: "LogixAI",
-//     description:
-//       "LogixAI is an AI-powered web platform featuring a ChatGPT-like conversational assistant, an AI website builder that generates responsive HTML, CSS, and JavaScript code, and intelligent image tools including format conversion and background removal. The platform leverages modern AI models, secure API integration, and optimized data pipelines to deliver high performance, scalability, and maintainability in production environments.",
-//     tags: [
-//       {
-//         name: "HTML",
-//         color: "blue-text-gradient",
-//       },
-//       {
-//         name: "React",
-//         color: "green-text-gradient",
-//       },
-//       {
-//         name: "Tailwind",
-//         color: "pink-text-gradient",
-//       },
-
-//     ],
-//       link: "https://projectcomingsoon-sigma.vercel.app/",
-//     status: "",
-//     item: [
-//       {
-//         id: 1,
-//         img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107155/4_y94uvw.jpg",
-//       },
-//       {
-//         id: 2,
-//         img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107155/2_mlobjj.jpg",
-//       },
-//       {
-//         id: 3,
-//         img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107154/5_nqlq1z.jpg",
-//       },
-//       {
-//         id: 4,
-//         img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107155/1_phzeiq.jpg",
-//       },
-//       {
-//         id: 5,
-//         img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107155/3_lis0w9.jpg",
-//       },
-//       {
-//         id: 6,
-//         img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107154/6_v7qnsm.jpg",
-//       },
-//     ],
-//     source_code_link: "https://github.com/shubham-kumar145/Weather-sk",
-//   },
-//   // 2
-//   {
-//     name: "ALGOARENA",
-//     description:
-//       "Developed a full-stack coding platform implementing JWT-based authentication and role-based access control (RBAC) for admin and user roles. Built admin workflows for problem creation, management, and moderation, while enabling users to write, execute, and submit code with real-time evaluation via Judge0 API integration. Integrated an AI-powered chatbot for user support, implemented premium content gating for paid users, and enabled secure, seamless payment processing for subscription-based access.",
-
-//     tags: [
-//       {
-//         name: "HTML",
-//         color: "blue-text-gradient",
-//       },
-//       {
-//         name: "TAILWIND",
-//         color: "green-text-gradient",
-//       },
-//       {
-//         name: "REACT",
-//         color: "yellow-text-gradient",
-//       },
-//     ],
-//       link: "https://algoleague.vercel.app/",
-//     status: "complete",
-//     item: [
-//       {
-//         id: 1,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161554_enr9uk.png",
-//       },
-//       {
-//         id: 2,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786383/Screenshot_2025-07-29_161517_ezzkzu.png",
-//       },
-//       {
-//         id: 3,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161622_hou4bo.png",
-//       },
-//     ],
-//     source_code_link: "https://github.com/shubham-kumar145/CodeBeast-sk",
-//   },
-//   //3
-//   {
-//     name: "Stylish-Wear-Aesthetics",
-//     description:
-//       "Developed a full-stack e-commerce platform implementing JWT and cookie-based authentication with role-based access control (RBAC) for admin and user roles. Designed and built separate admin and user dashboards, enabling real-time product creation, updates, and inventory management. Implemented secure authentication flows, protected routes, and a fully responsive user interface to support scalable product management and seamless user interactions.",
-//     tags: [
-//       {
-//         name: "HTML",
-//         color: "blue-text-gradient",
-//       },
-//       {
-//         name: "TAILWIND",
-//         color: "green-text-gradient",
-//       },
-//       {
-//         name: "REACT",
-//         color: "yellow-text-gradient",
-//       },
-//     ],
-//       link: "https://swa-shopping.vercel.app/",
-//     status: "complete",
-//     item: [
-//       {
-//         id: 1,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788080/Screenshot_2025-07-29_164512_ktl9ej.png",
-//       },
-//       {
-//         id: 2,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788079/Screenshot_2025-07-29_164538_ekcpdu.png",
-//       },
-//       {
-//         id: 3,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164600_h3v6uk.png",
-//       },
-//       {
-//         id: 4,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164617_vm3boi.png",
-//       },
-//       {
-//         id: 5,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164854_uggkge.png",
-//       },
-//       {
-//         id: 6,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164812_og8ves.png",
-//       },
-//     ],
-//     source_code_link: "https://github.com/shubham-kumar145/Smartstocker-sk",
-//   },
-//   //4
-
-//   {
-//     name: "PORTFOLIO WEBSITE",
-//     description:
-//       "Developed a fully responsive personal portfolio website using React.js and Tailwind CSS, implementing reusable components and modern frontend best practices. Built and structured sections for projects, resume, and professional profile with an emphasis on performance, accessibility, and cross-browser compatibility. Integrated interactive 3D components using Three.js to enhance UI interactivity and demonstrate advanced frontend development skills.",
-//     tags: [
-//       {
-//         name: "HTML",
-//         color: "blue-text-gradient",
-//       },
-//       {
-//         name: "TAILWIND",
-//         color: "green-text-gradient",
-//       },
-//       {
-//         name: "THREE JS",
-//         color: "pink-text-gradient",
-//       },
-//       {
-//         name: "REACT",
-//         color: "orange-text-gradient",
-//       },
-//     ],
-//       link: "https://ayushikumari.me/",
-//     status: "complete",
-//     item: [
-//       {
-//         id: 1,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783511/profile2_kqkxil.png",
-//       },
-//       {
-//         id: 2,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783509/profile3_ne54gu.png",
-//       },
-//       {
-//         id: 3,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783509/profile1_bvsebo.png",
-//       },
-//       {
-//         id: 4,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783821/profile4_nrhyx3.png",
-//       },
-//     ],
-//     source_code_link: "https://github.com/shubham-kumar145/Portfolio-sk",
-//   },
-//   //5
-//   {
-//     name: "weather webside",
-//     description:
-//       "Developed a real-time weather application using the OpenWeatherMap API to fetch and display live weather data, including temperature, humidity, wind speed, and location-based conditions. Implemented dynamic state-driven UI updates, city-based search functionality, and responsive layouts using React and Tailwind CSS. Integrated weather icons and conditional rendering to provide accurate, user-friendly forecast visualization across devices.",
-
-//     tags: [
-//       {
-//         name: "HTML",
-//         color: "blue-text-gradient",
-//       },
-//       {
-//         name: "CSS",
-//         color: "green-text-gradient",
-//       },
-//       {
-//         name: "JAVASCRIPT",
-//         color: "pink-text-gradient",
-//       },
-//     ],
-//       link: "https://weather-web-sk.vercel.app/",
-//     status: "complete",
-//     item: [
-//       {
-//         id: 1,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783810/weather1_f5znfg.png",
-//       },
-//       {
-//         id: 2,
-//         img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783809/weather2_tdszgv.png",
-//       },
-//     ],
-//     source_code_link: "https://github.com/shubham-kumar145/Weather-sk",
-//   },
-
-
-// ];
-
-// export { services, technologies, experiences, CodingProfile, MyclickPhoto, projects, Achievements, cloud };
 /////////////////////today///////////////////////
 import {
   mobile,
@@ -519,7 +21,8 @@ import {
   threejs,
   threejsmobile,
   aws,
-  logo_sk,
+  ardent,
+  bit_mesra,
 
   codeforce,
   codechef,
@@ -531,56 +34,68 @@ import {
 
 } from "../assets";
 
-export const navLinks = [
-  {
-    id: "about",
-    title: "About",
-  },
-  {
-    id: "education",
-    title: "Education",
-  },
-  {
-    id: "experience",
-    title: "Experience",
-  },
-  {
-    id: "tech",
-    title: "Skills",
-  },
-  {
-    id: "work",
-    title: "Project",
-  },
-  {
-    id: "certifications",
-    title: "Certifications",
-  },
- {
-    id: "contact",
-    title: "Coding ",
-  },
+import portfolioHome from "../assets/portfolio/home.jpg";
+import portfolioProfile from "../assets/portfolio/profile.jpg";
+import portfolioExperience from "../assets/portfolio/experience.jpg";
+import portfolioProjects from "../assets/portfolio/projects.jpg";
+import fullstack from "../assets/fullstack.svg";
+import { sectionConfig } from "./site";
 
-  {
-    id: "contact",
-    title: "Contact",
-  },
-];
+export * from "./site";
+
+export const navLinks = sectionConfig
+  .filter((section) => section.enabled && section.nav)
+  .map(({ id, nav }) => ({ id, title: nav }));
+
+// const services1 = [
+//   {
+//     title: " MERN Stack Developer",
+//     icon: web,
+//   },
+//   {
+//     title: "Frontend Developer",
+//     icon: mobile,
+//   },
+//   {
+//     title: "Backend Developer",
+//     icon: backend,
+//   },
+
+//   {
+//     title: "Deep Learning Developer",
+//     icon: backend,
+//     badge: HELLO
+//   },
+//     {
+//     title: "AI / ML Engineer ",
+//     icon: backend,
+//   },
+// ];
+
 
 const services = [
   {
-    title: " MERN Stack Developer",
+    title: "MERN Stack Developer",
     icon: web,
+    badge: "MongoDB, Express, React, Node.js",
   },
   {
-    title: "Frontend Developer",
-    icon: mobile,
+    title: "Full Stack Developer",
+    icon: fullstack,
+    badge: "React, Tailwind, REST APIs, MySQL",
   },
   {
-    title: "Backend Developer",
+    title: "AI / ML Engineer",
     icon: backend,
+    badge: "Python, TensorFlow, PyTorch",
+  },
+  {
+    title: "Deep Learning Developer",
+    icon: backend,
+    badge: "Python, Keras, OpenCV",
   },
 ];
+  
 
 const technologies = [
   {
@@ -639,13 +154,28 @@ const cloud = [
 
 const experiences = [
   {
-    title: "looking forward to my first industry internship ",
-    company_name: "",
-    icon: logo_sk,
-    iconBg: "#383E56",
-    date: "Present",
+    title: "Software Development Intern",
+    company_name: "Ardent Software",
+    location: "Remote",
+    icon: ardent,
+    date: "May 2026 – Jul 2026",
     points: [
-      "Although I haven't had a formal internship yet, I have been actively working on real-world projects to strengthen my development skills. From building responsive user interfaces to developing full-stack applications using React, Node.js, and MongoDB, I am continuously preparing myself to contribute effectively to a team. I am eager and open to internship opportunities where I can learn, grow, and build impactful solutions."],
+      "Built responsive, accessible React.js product, cart and order pages for a MERN e-commerce app with 500+ products, following WCAG 2.0 and testing across mobile, Mac and PC.",
+      "Designed modular REST APIs in Node.js and Express.js for users, products, inventory and orders, secured with JWT authentication and role-based access control, and validated in Postman.",
+      "Worked in an Agile team across the full SDLC using Git, pull requests and code reviews, and independently owned debugging and error handling.",
+    ],
+  },
+  {
+    title: "AI Research Intern",
+    company_name: "BIT Mesra (BIT-SIPAR 2026), Dept. of ECE",
+    location: "Ranchi",
+    icon: bit_mesra,
+    date: "Jun 2026 – Jul 2026",
+    points: [
+      "Built an end-to-end deep learning receiver for FSIM wireless systems in PyTorch (1-D ResNet, 1.1M parameters), replacing 4 classical signal-processing blocks without any channel knowledge.",
+      "Beat the published FSIM-Net (IEEE Comm. Letters, 2025) by 4.4–4.6 dB and the best classical receiver by 1.5–1.9 dB at a BER of 10⁻² (16QAM), on all 7 unseen channels.",
+      "Analyzed signal and channel issues across 3.8M simulated frames on Linux, ported MATLAB code to Python with a 100% match, and found and fixed a 2 dB bug.",
+    ],
   },
 ];
 
@@ -657,7 +187,7 @@ const CodingProfile = [
     image: colelio,
     achievements: [
       {
-        problem: "380",
+        problem: "668",
       },
     ],
   },
@@ -668,20 +198,30 @@ const CodingProfile = [
     image: geeksforgeeks,
     achievements: [
       {
-        Rank: "136(Institute Rank)",
-        problem: "161",
+        Rank: "125(Institute Rank)",
+        problem: "169",
       },
     ],
   },
   {
     name: "LeetCode",
-    username: "ayushikr2004",
+    username: "ayushi48",
     link: "https://leetcode.com/u/ayushi48/",
     image: leetcode,
     achievements: [
       {
-        Rank: "1493(contest rating)",
-        problem: "211",
+        Rank: "1512(contest rating)",
+        problem: "504",
+      },
+    ],
+  },
+  {
+    // Add `username`, `link` and `problem` here to show them on the card.
+    name: "CodeChef",
+    image: codechef,
+    achievements: [
+      {
+        Rank: "785(Global Rank, CodeChef Challenge)",
       },
     ],
   },
@@ -735,10 +275,136 @@ const Achievements = [
   },
 ];
 
+// const projects = [
+
+
+
+
+//   // 1
+//   {
+//     name: "LogixAI",
+//     description:
+//       "AI-powered web platform with a ChatGPT-style conversational assistant, a drag-and-drop website builder that outputs production-ready HTML/CSS/JS, and intelligent image tools for format conversion and background removal — all backed by secure API integration and optimised data pipelines.",
+//     tags: [
+//       { name: "HTML",     color: "blue-text-gradient"  },
+//       { name: "React",    color: "green-text-gradient" },
+//       { name: "Tailwind", color: "pink-text-gradient"  },
+//     ],
+//     link: "https://projectcomingsoon-sigma.vercel.app/",
+//     status: "",
+//     item: [
+//       { id: 1, img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107155/4_y94uvw.jpg"  },
+//       { id: 2, img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107155/2_mlobjj.jpg"  },
+//       { id: 3, img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107154/5_nqlq1z.jpg"  },
+//       { id: 4, img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107155/1_phzeiq.jpg"  },
+//       { id: 5, img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107155/3_lis0w9.jpg"  },
+//       { id: 6, img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107154/6_v7qnsm.jpg"  },
+//     ],
+//     source_code_link: "https://github.com/shubham-kumar145/Weather-sk",
+//   },
+//   // 2
+//   {
+//     name: "ALGOARENA",
+//     description:
+//       "Full-stack competitive coding platform with JWT-based auth and RBAC for admin/user roles. Admins manage problems end-to-end; users write, execute, and submit code via Judge0 API. Features an AI support chatbot, Stripe-powered premium gating, and real-time submission evaluation.",
+//     tags: [
+//       { name: "HTML",    color: "blue-text-gradient"   },
+//       { name: "TAILWIND",color: "green-text-gradient"  },
+//       { name: "REACT",   color: "yellow-text-gradient" },
+//     ],
+//     link: "https://algoleague.vercel.app/",
+//     status: "complete",
+//     item: [
+//       { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161554_enr9uk.png" },
+//       { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786383/Screenshot_2025-07-29_161517_ezzkzu.png" },
+//       { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161622_hou4bo.png" },
+//     ],
+//     source_code_link: "https://github.com/shubham-kumar145/CodeBeast-sk",
+//   },
+//   // 3
+//   {
+//     name: "Stylish-Wear-Aesthetics",
+//     description:
+//       "Production-grade e-commerce platform with JWT + cookie-based auth and RBAC. Separate admin and user dashboards support live product creation, updates, and inventory management — wrapped in a fully responsive, performance-optimised UI with protected routes throughout.",
+//     tags: [
+//       { name: "HTML",    color: "blue-text-gradient"   },
+//       { name: "TAILWIND",color: "green-text-gradient"  },
+//       { name: "REACT",   color: "yellow-text-gradient" },
+//     ],
+//     link: "https://swa-shopping.vercel.app/",
+//     status: "complete",
+//     item: [
+//       { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788080/Screenshot_2025-07-29_164512_ktl9ej.png" },
+//       { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788079/Screenshot_2025-07-29_164538_ekcpdu.png" },
+//       { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164600_h3v6uk.png" },
+//       { id: 4, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164617_vm3boi.png" },
+//       { id: 5, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164854_uggkge.png" },
+//       { id: 6, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164812_og8ves.png" },
+//     ],
+//     source_code_link: "https://github.com/shubham-kumar145/Smartstocker-sk",
+//   },
+//   // 4
+//   {
+//     name: "PORTFOLIO WEBSITE",
+//     description:
+//       "Responsive personal portfolio built with React and Tailwind CSS, featuring reusable component architecture, optimised performance, and cross-browser compatibility. Integrates interactive 3D visuals via Three.js to demonstrate advanced frontend capability.",
+//     tags: [
+//       { name: "HTML",    color: "blue-text-gradient"  },
+//       { name: "TAILWIND",color: "green-text-gradient" },
+//       { name: "THREE JS",color: "pink-text-gradient"  },
+//       { name: "REACT",   color: "orange-text-gradient"},
+//     ],
+//     link: "https://ayushikumari.me/",
+//     status: "complete",
+//     item: [
+//       { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783511/profile2_kqkxil.png" },
+//       { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783509/profile3_ne54gu.png" },
+//       { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783509/profile1_bvsebo.png" },
+//       { id: 4, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783821/profile4_nrhyx3.png" },
+//     ],
+//     source_code_link: "https://github.com/shubham-kumar145/Portfolio-sk",
+//   },
+
+
+
+ 
+
+
+
+
+
+
+  
+//   // 5
+//   {
+//     name: "Weather Website",
+//     description:
+//       "Real-time weather app powered by the OpenWeatherMap API, displaying live temperature, humidity, and wind data with city-based search. Uses React state-driven rendering, conditional weather icons, and Tailwind CSS for a responsive, device-agnostic layout.",
+//     tags: [
+//       { name: "HTML",       color: "blue-text-gradient"  },
+//       { name: "CSS",        color: "green-text-gradient" },
+//       { name: "JAVASCRIPT", color: "pink-text-gradient"  },
+//     ],
+//     link: "https://weather-web-sk.vercel.app/",
+//     status: "complete",
+//     item: [
+//       { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783810/weather1_f5znfg.png" },
+//       { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783809/weather2_tdszgv.png" },
+//     ],
+//     source_code_link: "https://github.com/shubham-kumar145/Weather-sk",
+//   },
+// ];
+
+
+
 const projects = [
+
+  // ── Web Dev Projects ──────────────────────────────────────
+
   // 1
   {
     name: "LogixAI",
+    type: "web",
     description:
       "AI-powered web platform with a ChatGPT-style conversational assistant, a drag-and-drop website builder that outputs production-ready HTML/CSS/JS, and intelligent image tools for format conversion and background removal — all backed by secure API integration and optimised data pipelines.",
     tags: [
@@ -746,7 +412,7 @@ const projects = [
       { name: "React",    color: "green-text-gradient" },
       { name: "Tailwind", color: "pink-text-gradient"  },
     ],
-    link: "https://projectcomingsoon-sigma.vercel.app/",
+    link: "https://logixai-two.vercel.app/",
     status: "",
     item: [
       { id: 1, img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107155/4_y94uvw.jpg"  },
@@ -756,11 +422,13 @@ const projects = [
       { id: 5, img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107155/3_lis0w9.jpg"  },
       { id: 6, img: "https://res.cloudinary.com/dkbowuecy/image/upload/v1767107154/6_v7qnsm.jpg"  },
     ],
-    source_code_link: "https://github.com/shubham-kumar145/Weather-sk",
+    source_code_link: "https://github.com/ayushi48/Logixai",
   },
+
   // 2
   {
     name: "ALGOARENA",
+    type: "web",
     description:
       "Full-stack competitive coding platform with JWT-based auth and RBAC for admin/user roles. Admins manage problems end-to-end; users write, execute, and submit code via Judge0 API. Features an AI support chatbot, Stripe-powered premium gating, and real-time submission evaluation.",
     tags: [
@@ -768,18 +436,20 @@ const projects = [
       { name: "TAILWIND",color: "green-text-gradient"  },
       { name: "REACT",   color: "yellow-text-gradient" },
     ],
-    link: "https://algoleague.vercel.app/",
+    link: "https://algo-league1.vercel.app/",
     status: "complete",
     item: [
       { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161554_enr9uk.png" },
       { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786383/Screenshot_2025-07-29_161517_ezzkzu.png" },
       { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161622_hou4bo.png" },
     ],
-    source_code_link: "https://github.com/shubham-kumar145/CodeBeast-sk",
+    source_code_link: "https://github.com/ayushi48/AlgoLeague1",
   },
+
   // 3
   {
     name: "Stylish-Wear-Aesthetics",
+    type: "web",
     description:
       "Production-grade e-commerce platform with JWT + cookie-based auth and RBAC. Separate admin and user dashboards support live product creation, updates, and inventory management — wrapped in a fully responsive, performance-optimised UI with protected routes throughout.",
     tags: [
@@ -797,11 +467,13 @@ const projects = [
       { id: 5, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164854_uggkge.png" },
       { id: 6, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753788078/Screenshot_2025-07-29_164812_og8ves.png" },
     ],
-    source_code_link: "https://github.com/shubham-kumar145/Smartstocker-sk",
+    source_code_link: "https://github.com/ayushi48/Stylish_Wear_Aesthetics",
   },
+
   // 4
   {
     name: "PORTFOLIO WEBSITE",
+    type: "web",
     description:
       "Responsive personal portfolio built with React and Tailwind CSS, featuring reusable component architecture, optimised performance, and cross-browser compatibility. Integrates interactive 3D visuals via Three.js to demonstrate advanced frontend capability.",
     tags: [
@@ -813,18 +485,18 @@ const projects = [
     link: "https://ayushikumari.me/",
     status: "complete",
     item: [
-      { id: 1, img: "https://res.cloudinary.com/dyjgl5yrr/image/upload/v1781014309/Screenshot_2026-06-09_191806_b26mrq.png" },
-      { id: 2, img: "https://res.cloudinary.com/dyjgl5yrr/image/upload/v1781014309/Screenshot_2026-06-09_191825_d9bmzv.png" },
-      { id: 3, img: "https://res.cloudinary.com/dyjgl5yrr/image/upload/v1781014308/Screenshot_2026-06-09_191843_pqyhdp.png" },
-      { id: 4, img: "https://res.cloudinary.com/dyjgl5yrr/image/upload/v1781014309/Screenshot_2026-06-09_191924_ffe54z.png" },
-      { id: 5, img: "https://res.cloudinary.com/dyjgl5yrr/image/upload/v1781014308/Screenshot_2026-06-09_191910_g2whqm.png" },
-      { id: 6, img: "https://res.cloudinary.com/dyjgl5yrr/image/upload/v1781014311/Screenshot_2026-06-09_191943_fue1ga.png" },
+      { id: 1, img: portfolioHome },
+      { id: 2, img: portfolioProfile },
+      { id: 3, img: portfolioExperience },
+      { id: 4, img: portfolioProjects },
     ],
     source_code_link: "https://github.com/ayushi48/Portfolio_updated",
   },
+
   // 5
   {
     name: "Weather Website",
+    type: "web",
     description:
       "Real-time weather app powered by the OpenWeatherMap API, displaying live temperature, humidity, and wind data with city-based search. Uses React state-driven rendering, conditional weather icons, and Tailwind CSS for a responsive, device-agnostic layout.",
     tags: [
@@ -838,9 +510,144 @@ const projects = [
       { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783810/weather1_f5znfg.png" },
       { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753783809/weather2_tdszgv.png" },
     ],
-    source_code_link: "https://github.com/shubham-kumar145/Weather-sk",
+    source_code_link: "https://github.com/ayushi48/weather_website",
+  },
+
+  // ── AI / ML / DL Projects ─────────────────────────────────
+
+  // ML 1
+  {
+    name: "ALGOARENA",
+    type: "ml",
+    category: "AI PLATFORM",
+    description:
+      "Full-stack competitive coding platform with JWT-based auth and RBAC for admin/user roles. Admins manage problems end-to-end; users write, execute, and submit code via Judge0 API. Features an AI support chatbot, Stripe-powered premium gating, and real-time submission evaluation.",
+    tags: [
+      { name: "HTML",    color: "blue-text-gradient"   },
+      { name: "TAILWIND",color: "green-text-gradient"  },
+      { name: "REACT",   color: "yellow-text-gradient" },
+    ],
+    link: "https://algoleague.vercel.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161554_enr9uk.png" },
+      { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786383/Screenshot_2025-07-29_161517_ezzkzu.png" },
+      { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161622_hou4bo.png" },
+    ],
+    source_code_link: "https://github.com/shubham-kumar145/CodeBeast-sk",
+  },
+
+  // ML 2
+  {
+    name: "ALGOARENA",
+    type: "ml",
+    category: "AI PLATFORM",
+    description:
+      "Full-stack competitive coding platform with JWT-based auth and RBAC for admin/user roles. Admins manage problems end-to-end; users write, execute, and submit code via Judge0 API. Features an AI support chatbot, Stripe-powered premium gating, and real-time submission evaluation.",
+    tags: [
+      { name: "HTML",    color: "blue-text-gradient"   },
+      { name: "TAILWIND",color: "green-text-gradient"  },
+      { name: "REACT",   color: "yellow-text-gradient" },
+    ],
+    link: "https://algoleague.vercel.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161554_enr9uk.png" },
+      { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786383/Screenshot_2025-07-29_161517_ezzkzu.png" },
+      { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161622_hou4bo.png" },
+    ],
+    source_code_link: "https://github.com/shubham-kumar145/CodeBeast-sk",
+  },
+
+  // ML 3
+  {
+    name: "ALGOARENA",
+    type: "ml",
+    category: "AI PLATFORM",
+    description:
+      "Full-stack competitive coding platform with JWT-based auth and RBAC for admin/user roles. Admins manage problems end-to-end; users write, execute, and submit code via Judge0 API. Features an AI support chatbot, Stripe-powered premium gating, and real-time submission evaluation.",
+    tags: [
+      { name: "HTML",    color: "blue-text-gradient"   },
+      { name: "TAILWIND",color: "green-text-gradient"  },
+      { name: "REACT",   color: "yellow-text-gradient" },
+    ],
+    link: "https://algoleague.vercel.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161554_enr9uk.png" },
+      { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786383/Screenshot_2025-07-29_161517_ezzkzu.png" },
+      { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161622_hou4bo.png" },
+    ],
+    source_code_link: "https://github.com/shubham-kumar145/CodeBeast-sk",
+  },
+
+  // ML 4
+  {
+    name: "ALGOARENA",
+    type: "ml",
+    category: "AI PLATFORM",
+    description:
+      "Full-stack competitive coding platform with JWT-based auth and RBAC for admin/user roles. Admins manage problems end-to-end; users write, execute, and submit code via Judge0 API. Features an AI support chatbot, Stripe-powered premium gating, and real-time submission evaluation.",
+    tags: [
+      { name: "HTML",    color: "blue-text-gradient"   },
+      { name: "TAILWIND",color: "green-text-gradient"  },
+      { name: "REACT",   color: "yellow-text-gradient" },
+    ],
+    link: "https://algoleague.vercel.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161554_enr9uk.png" },
+      { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786383/Screenshot_2025-07-29_161517_ezzkzu.png" },
+      { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161622_hou4bo.png" },
+    ],
+    source_code_link: "https://github.com/shubham-kumar145/CodeBeast-sk",
+  },
+
+  // ML 5
+  {
+    name: "ALGOARENA",
+    type: "ml",
+    category: "AI PLATFORM",
+    description:
+      "Full-stack competitive coding platform with JWT-based auth and RBAC for admin/user roles. Admins manage problems end-to-end; users write, execute, and submit code via Judge0 API. Features an AI support chatbot, Stripe-powered premium gating, and real-time submission evaluation.",
+    tags: [
+      { name: "HTML",    color: "blue-text-gradient"   },
+      { name: "TAILWIND",color: "green-text-gradient"  },
+      { name: "REACT",   color: "yellow-text-gradient" },
+    ],
+    link: "https://algoleague.vercel.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161554_enr9uk.png" },
+      { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786383/Screenshot_2025-07-29_161517_ezzkzu.png" },
+      { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161622_hou4bo.png" },
+    ],
+    source_code_link: "https://github.com/shubham-kumar145/CodeBeast-sk",
+  },
+
+  // ML 6
+  {
+    name: "ALGOARENA",
+    type: "ml",
+    category: "AI PLATFORM",
+    description:
+      "Full-stack competitive coding platform with JWT-based auth and RBAC for admin/user roles. Admins manage problems end-to-end; users write, execute, and submit code via Judge0 API. Features an AI support chatbot, Stripe-powered premium gating, and real-time submission evaluation.",
+    tags: [
+      { name: "HTML",    color: "blue-text-gradient"   },
+      { name: "TAILWIND",color: "green-text-gradient"  },
+      { name: "REACT",   color: "yellow-text-gradient" },
+    ],
+    link: "https://algoleague.vercel.app/",
+    status: "complete",
+    item: [
+      { id: 1, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161554_enr9uk.png" },
+      { id: 2, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786383/Screenshot_2025-07-29_161517_ezzkzu.png" },
+      { id: 3, img: "https://res.cloudinary.com/dejblby8o/image/upload/v1753786384/Screenshot_2025-07-29_161622_hou4bo.png" },
+    ],
+    source_code_link: "https://github.com/shubham-kumar145/CodeBeast-sk",
   },
 ];
+
 
 
 const certificationsData = [
@@ -851,8 +658,7 @@ const certificationsData = [
     title: "Graph Theory Programming Camp",
     topics: ["Graph Theory", "Advanced Graph Problems", "DSA"],
     date: "2026",
-    // file: null, // cert2,
- file: "https://drive.google.com/file/d/1-2mT1il6-QtnXxgVtteO2gM8btXUIF88/preview",
+    file: "https://drive.google.com/file/d/1-2mT1il6-QtnXxgVtteO2gM8btXUIF88/preview",
     fileName: "Ayushi_GraphTheory_Certificate.png",
     icon: "🥇",
   },
@@ -863,9 +669,7 @@ const certificationsData = [
     title: "Front-End Software Engineering Job Simulation",
     topics: ["React Web App", "Frontend Engineering", "Job Simulation"],
     date: "2026",
-    // file: null, // cert1,
-    file: "https://drive.google.com/file/d/1-2mT1il6-QtnXxgVtteO2gM8btXUIF88/preview",
-     file: "https://drive.google.com/file/d/1DsiFjlI9UFU6rS5eBgARV5AfKYCqKmEg/preview",
+    file: "https://drive.google.com/file/d/1DsiFjlI9UFU6rS5eBgARV5AfKYCqKmEg/preview",
     fileName: "Ayushi_Skyscanner_FrontEnd_Certificate.png",
     icon: "🏆",
   },
@@ -879,7 +683,7 @@ const educationData = [
     degree: "B.Tech — Electronics & Communication Engineering",
     school: "Birla Institute of Technology, Mesra",
     location: "Ranchi, Jharkhand",
-    score: "8.58 / 10",
+    score: "8.63 / 10",
     scoreLabel: "CGPA",
     status: "ongoing",
     detail: "Core focus on Signal Processing, Embedded Systems & Software Engineering",

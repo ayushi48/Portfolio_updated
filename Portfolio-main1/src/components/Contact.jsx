@@ -1,151 +1,89 @@
-import React, { useRef, useState } from "react";
-import { motion } from "framer-motion";
+import { useState } from "react";
 import emailjs from "@emailjs/browser";
+import { Send } from "lucide-react";
 
-import { styles } from "../styles";
 import { EarthCanvas } from "./canvas";
 import { SectionWrapper } from "../hoc";
-import { slideIn } from "../utils/motion";
+import { GlassCard, Reveal, SectionHeading, SocialLinks } from "./ui";
+
+const EMPTY_FORM = { name: "", email: "", message: "" };
+
+const FIELDS = [
+  { name: "name", label: "Your name", type: "text", placeholder: "What's your name?", autoComplete: "name" },
+  { name: "email", label: "Your email", type: "email", placeholder: "you@example.com", autoComplete: "email" },
+];
 
 const Contact = () => {
-  const formRef = useRef();
-  const [form, setForm] = useState({
-    name: "",
-    email: "",
-    message: "",
-  });
+  const [form, setForm] = useState(EMPTY_FORM);
+  const [status, setStatus] = useState("idle"); // idle | sending | sent | error
 
-  const [loading, setLoading] = useState(false);
-
-  const handleChange = (e) => {
-    const { target } = e;
-    const { name, value } = target;
-
-    setForm({
-      ...form,
-      [name]: value,
-    });
+  const handleChange = ({ target: { name, value } }) => {
+    setForm((current) => ({ ...current, [name]: value }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setLoading(true);
-
-    emailjs.send(
-      import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
-      import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
-      {
-        name: form.name,
-        email: form.email,
-        message: form.message,
-        title: "New Contact Message",
-      },
-      import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
-    ).then(
-        () => {
-          setLoading(false);
-          alert("Thank you. I will get back to you as soon as possible.");
-
-          setForm({
-            name: "",
-            email: "",
-            message: "",
-          });
-        },
-        (error) => {
-          setLoading(false);
-          console.error(error);
-          alert("Ahh, something went wrong. Please try again.");
-        }
+    setStatus("sending");
+    try {
+      await emailjs.send(
+        import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
+        import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
+        { ...form, title: "New Contact Message" },
+        import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
       );
+      setStatus("sent");
+      setForm(EMPTY_FORM);
+    } catch (error) {
+      console.error(error);
+      setStatus("error");
+    }
   };
 
   return (
-    <div className={`xl:mt-12 flex xl:flex-row flex-col-reverse gap-10 overflow-hidden`}>
-      <motion.div
-        variants={slideIn("left", "tween", 0.2, 1)}
-        className='flex-[0.75] bg-black-100 p-8 rounded-2xl'
-      >
-        <p className={styles.sectionSubText}>Get in touch</p>
-        <h3 className={styles.sectionHeadText}>Contact.</h3>
+    <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-2">
+      <Reveal>
+        <GlassCard className="p-6 sm:p-8">
+          <SectionHeading eyebrow="Get in touch" title="Contact" />
 
-        <form
-          ref={formRef}
-          onSubmit={handleSubmit}
-          className='mt-12 flex flex-col gap-8'
-        >
-          <motion.label
-            className='flex flex-col'
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2 }}
-          >
-            <span className='text-white font-medium mb-4'>Your Name</span>
-            <motion.input
-              type='text'
-              name='name'
-              value={form.name}
-              onChange={handleChange}
-              placeholder="What's your good name?"
-              className='bg-tertiary py-4 px-6 placeholder:text-secondary text-white rounded-lg outline-none border-none font-medium'
-              whileFocus={{ scale: 1.03 }}
-              transition={{ type: "spring", stiffness: 300 }}
-            />
-          </motion.label>
+          <form onSubmit={handleSubmit} className="mt-6 flex flex-col gap-5">
+            {FIELDS.map(({ name, label, ...input }) => (
+              <label key={name} className="flex flex-col gap-2 text-[14px] font-medium text-white">
+                {label}
+                <input {...input} name={name} value={form[name]} onChange={handleChange} required className="field" />
+              </label>
+            ))}
 
-          <motion.label
-            className='flex flex-col'
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.3 }}
-          >
-            <span className='text-white font-medium mb-4'>Your email</span>
-            <motion.input
-              type='email'
-              name='email'
-              value={form.email}
-              onChange={handleChange}
-              placeholder="What's your web address?"
-              className='bg-tertiary py-4 px-6 placeholder:text-secondary text-white rounded-lg outline-none border-none font-medium'
-              whileFocus={{ scale: 1.03 }}
-            />
-          </motion.label>
+            <label className="flex flex-col gap-2 text-[14px] font-medium text-white">
+              Your message
+              <textarea
+                rows={5}
+                name="message"
+                value={form.message}
+                onChange={handleChange}
+                placeholder="What would you like to say?"
+                required
+                className="field resize-y"
+              />
+            </label>
 
-          <motion.label
-            className='flex flex-col'
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4 }}
-          >
-            <span className='text-white font-medium mb-4'>Your Message/Feedback</span>
-            <motion.textarea
-              rows={7}
-              name='message'
-              value={form.message}
-              onChange={handleChange}
-              placeholder='What you want to say?'
-              className='bg-tertiary py-4 px-6 placeholder:text-secondary text-white rounded-lg outline-none border-none font-medium'
-              whileFocus={{ scale: 1.02 }}
-            />
-          </motion.label>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <button type="submit" disabled={status === "sending"} className="btn-primary">
+                {status === "sending" ? "Sending..." : "Send message"} <Send size={16} aria-hidden="true" />
+              </button>
+              <SocialLinks />
+            </div>
 
-          <motion.button
-            type='submit'
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            className='bg-tertiary py-3 px-8 rounded-xl outline-none w-fit text-white font-bold shadow-md shadow-primary'
-          >
-            {loading ? "Sending..." : "Send"}
-          </motion.button>
-        </form>
-      </motion.div>
+            <p role="status" className="min-h-[22px] text-[14px]">
+              {status === "sent" && <span className="text-green-300">Thank you! I'll get back to you as soon as possible.</span>}
+              {status === "error" && <span className="text-pink-300">Something went wrong. Please try again or email me directly.</span>}
+            </p>
+          </form>
+        </GlassCard>
+      </Reveal>
 
-      <motion.div
-        variants={slideIn("right", "tween", 0.2, 1)}
-        className='xl:flex-1 xl:h-auto md:h-[550px] h-[350px]'
-      >
+      <Reveal delay={0.15} className="h-[350px] md:h-[500px] lg:h-auto">
         <EarthCanvas />
-      </motion.div>
+      </Reveal>
     </div>
   );
 };

@@ -21,6 +21,8 @@ import cpp from "./tech/cpp.png"
 import python from './tech/python.png'
 import aws from './tech/aws.png'
 import logo_sk from "./company/logo_sk.png";
+import ardent from "./company/ardent.png";
+import bit_mesra from "./company/bit_mesra.png";
 import codeforce from "./codingprofilepic/codeforce.png"
 import codechef from "./codingprofilepic/codechef.jpg"
 import leetcode from "./codingprofilepic/leetcode.png"
@@ -54,6 +56,8 @@ export {
   aws,
 
   logo_sk,
+  ardent,
+  bit_mesra,
 
 
   codeforce,

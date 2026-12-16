@@ -1,37 +1,45 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter } from "react-router-dom";
 
-import { About, Contact, Experience,Education, Feedbacks, Hero, Navbar, Tech, Works, MyClick, StarsCanvas } from "./components";
+import { About, Contact, Experience, Education, Hero, Navbar, Tech, Works, StarsCanvas } from "./components";
 import Achievements from "./components/Achievements";
 import Certifications from "./components/Certifications";
-// import Education from "./components/Education";
+import CodeProfile from "./components/CodeProfile";
+import Coding from "./components/Coding";
+import { BackToTop, Footer, ScrollProgress, SiteBackground } from "./components/ui";
+import { sectionConfig } from "./constants/site";
 
-const App = () => {
-  return (
-    <BrowserRouter>
-      <div className='relative z-0 bg-gradient-to-b from-[#000000]  via-[#160726] to-[#0e0013]'>
-        <div>
-          <Navbar />
-          <Hero />
-          <StarsCanvas />
-        </div>
-        <About />
-        <Education/>
-        <Experience />
-        <Tech />
-        <Works />
-       <Certifications/>
-        <Feedbacks />
-        <Achievements/>
-        {/* <Coding/> */}
-        {/* <MyClick /> */}
-        <div className='relative z-0'>
-          <Contact />
-          <StarsCanvas />
-        </div>
-      </div>
-    </BrowserRouter>
-    
-  );
-}
+// Order and visibility come from sectionConfig in constants/site.js.
+const SECTION_COMPONENTS = {
+  about: About,
+  profile: CodeProfile,
+  education: Education,
+  experience: Experience,
+  tech: Tech,
+  work: Works,
+  certifications: Certifications,
+  achievements: Achievements,
+  coding: Coding,
+  contact: Contact,
+};
+
+const App = () => (
+  <BrowserRouter>
+    <div className="relative z-0 bg-[#06030f]">
+      <SiteBackground />
+      <StarsCanvas />
+      <ScrollProgress />
+      <Navbar />
+      <Hero />
+      {sectionConfig
+        .filter((section) => section.enabled)
+        .map(({ id }) => {
+          const Section = SECTION_COMPONENTS[id];
+          return <Section key={id} />;
+        })}
+      <Footer />
+      <BackToTop />
+    </div>
+  </BrowserRouter>
+);
 
 export default App;

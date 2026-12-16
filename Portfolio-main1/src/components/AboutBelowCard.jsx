@@ -215,6 +215,8 @@ const services = [
   { title: "MERN Stack Developer", icon: PLACEHOLDER, badge: "Full-Stack" },
   { title: "Frontend Developer",   icon: PLACEHOLDER, badge: "React · Next.js" },
   { title: "Backend Developer",    icon: PLACEHOLDER, badge: "Node · Express" },
+    { title: "Deep Learning Developer",    icon: PLACEHOLDER, badge: "PYTHON, KERAS, OPENCV" },
+    { title: "AI / ML Developer  ",    icon: PLACEHOLDER, badge: "PYTHON, tensorflow,pytorch" },
 ];
 
 export default function App() {
