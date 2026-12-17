@@ -40,23 +40,25 @@ const Contact = () => {
   };
 
   return (
-    <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-2">
+    <>
+    <SectionHeading eyebrow="Get in touch" title="Contact" />
+    <div className="mt-8 grid grid-cols-1 items-stretch gap-8 lg:grid-cols-2">
       <Reveal>
         <GlassCard className="p-6 sm:p-8">
-          <SectionHeading eyebrow="Get in touch" title="Contact" />
-
-          <form onSubmit={handleSubmit} className="mt-6 flex flex-col gap-5">
-            {FIELDS.map(({ name, label, ...input }) => (
-              <label key={name} className="flex flex-col gap-2 text-[14px] font-medium text-white">
-                {label}
-                <input {...input} name={name} value={form[name]} onChange={handleChange} required className="field" />
-              </label>
-            ))}
+          <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              {FIELDS.map(({ name, label, ...input }) => (
+                <label key={name} className="flex min-w-0 flex-col gap-2 text-[14px] font-medium text-white">
+                  {label}
+                  <input {...input} name={name} value={form[name]} onChange={handleChange} required className="field" />
+                </label>
+              ))}
+            </div>
 
             <label className="flex flex-col gap-2 text-[14px] font-medium text-white">
               Your message
               <textarea
-                rows={5}
+                rows={4}
                 name="message"
                 value={form.message}
                 onChange={handleChange}
@@ -85,6 +87,7 @@ const Contact = () => {
         <EarthCanvas />
       </Reveal>
     </div>
+    </>
   );
 };
 

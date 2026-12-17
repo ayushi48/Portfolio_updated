@@ -32,15 +32,15 @@ const ProfileCard = ({ name, username, link, image, achievements = [] }) => (
       )}
     </div>
     <div className="flex flex-1 flex-col gap-4 p-5">
-      <div className="flex items-center gap-3">
+      <div className="coding-id flex items-center gap-3">
         <img
           src={image}
           alt=""
           loading="lazy"
-          className="h-16 w-24 shrink-0 rounded-2xl bg-white object-contain p-1 shadow-[0_0_20px_rgba(181,140,255,0.4)]"
+          className="h-16 w-24 lg:h-[84px] lg:w-36 shrink-0 rounded-2xl bg-white object-contain p-2 shadow-[0_0_20px_rgba(181,140,255,0.4)]"
         />
         <div className="min-w-0">
-          <h3 className="font-display text-[18px] font-bold leading-tight text-white">{name}</h3>
+          <h3 className="font-display text-[18px] font-bold leading-tight">{name}</h3>
           {username && <p className="truncate font-mono text-[13px] text-muted">@{username}</p>}
         </div>
       </div>
@@ -63,7 +63,7 @@ const ProfileCard = ({ name, username, link, image, achievements = [] }) => (
 const Coding = () => (
   <>
     <SectionHeading eyebrow="Where I compete" title="Coding Platforms" subtitle="My achievements across platforms" />
-    <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2">
+    <div className="coding-grid mt-8 grid grid-cols-1 gap-5 md:grid-cols-2">
       {CodingProfile.map((profile, index) => (
         <Reveal key={profile.name} delay={index * 0.08} className="h-full">
           <ProfileCard {...profile} />

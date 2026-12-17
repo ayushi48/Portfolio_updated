@@ -1,6 +1,7 @@
+import Colorful from "./Colorful";
 import Reveal from "./Reveal";
 
-const SectionHeading = ({ eyebrow, title, subtitle, align = "left", level = 2, className = "" }) => {
+const SectionHeading = ({ eyebrow, title, subtitle, align = "center", level = 2, className = "" }) => {
   const Heading = `h${level}`;
   const centered = align === "center";
 
@@ -17,7 +18,7 @@ const SectionHeading = ({ eyebrow, title, subtitle, align = "left", level = 2, c
       </Heading>
       {subtitle && (
         <p className={`mt-3 text-[15px] sm:text-[17px] leading-relaxed text-muted ${centered ? "mx-auto" : ""} max-w-2xl`}>
-          {subtitle}
+          <Colorful>{subtitle}</Colorful>
         </p>
       )}
     </Reveal>

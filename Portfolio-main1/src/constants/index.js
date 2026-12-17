@@ -49,7 +49,6 @@ import projectChatting from "../assets/projects/chatting.jpg";
 import projectSnapgram from "../assets/projects/snapgram.svg";
 import projectTodo from "../assets/projects/todo.jpg";
 import projectPassword from "../assets/projects/password.jpg";
-import projectComingSoon from "../assets/projects/comingsoon.jpg";
 import { sectionConfig } from "./site";
 
 export * from "./site";
@@ -108,78 +107,67 @@ const services = [
 ];
   
 
-const technologies = [
+/* The tile grid in the Technology Stack section. One group per row, read in a
+   fixed order: the languages first, then the layers built on top of them. */
+const techStack = [
   {
-    name: "C",
-    icon: c,
+    id: "languages",
+    title: "Languages",
+    items: [
+      { name: "C", icon: c },
+      { name: "C++", icon: cpp },
+      { name: "Python", icon: python },
+      { name: "JavaScript", icon: javascript },
+      { name: "SQL", icon: sql },
+    ],
   },
   {
-    name: "HTML",
-    icon: html,
+    id: "frontend",
+    title: "Frontend",
+    items: [
+      { name: "HTML", icon: html },
+      { name: "CSS", icon: css },
+      { name: "Tailwind CSS", icon: tailwind },
+      { name: "React JS", icon: reactjs },
+      { name: "Redux Toolkit", icon: redux },
+      { name: "Three JS", icon: threejs, mobileIcon: threejsmobile },
+    ],
   },
   {
-    name: "CSS",
-    icon: css,
-  },
-  {
-    name: "JavaScript",
-    icon: javascript,
-  },
-  {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
-    name: "Node JS",
-    icon: nodejs,
-  },
-  {
-    name: "Express.js",
-    icon: express,
-  },
-  {
-    name: "Three JS",
-    icon: threejs,
-    mobileIcon: threejsmobile,
-  },
-  {
-    name: "c++",
-    icon: cpp,
-  },
-  {
-    name: "python",
-    icon: python,
+    id: "backendAndDatabases",
+    title: "Backend, Databases & Tools",
+    items: [
+      { name: "Node JS", icon: nodejs },
+      { name: "Express.js", icon: express },
+      { name: "MongoDB", icon: mongodb },
+      { name: "MySQL", icon: mysql },
+      { name: "Redis", icon: redis },
+      { name: "Git / GitHub", icon: git },
+    ],
   },
 ];
 
-const cloud = [
+// Text-only skill cards, taken from the resume.
+const skillGroups = [
   {
-    name: "MySQL",
-    icon: mysql,
+    title: "Core CS Subjects",
+    subtitle: "The foundations I build on",
+    items: ["Data Structures & Algorithms", "Object-Oriented Programming", "Operating Systems", "DBMS", "Computer Networks", "Algorithm Design", "Complexity Analysis"],
   },
   {
-    name: "SQL",
-    icon: sql,
+    title: "AI & Deep Learning",
+    subtitle: "Teaching models to learn",
+    items: ["Deep Learning", "PyTorch", "TensorFlow", "Keras", "OpenCV", "MATLAB"],
   },
   {
-    name: "Redis",
-    icon: redis,
+    title: "Backend & Security",
+    subtitle: "Fast, safe server-side systems",
+    items: ["REST APIs", "JWT Authentication", "Role-Based Access Control", "Mongoose", "Redis Caching", "Performance Optimization", "Scalable Systems"],
   },
   {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
-    name: "Git /GitHub",
-    icon: git,
+    title: "Tools & Practices",
+    subtitle: "How I ship and collaborate",
+    items: ["GitHub Actions (CI/CD)", "Postman", "Linux", "Vercel", "Render", "VS Code", "Agile", "Code Review", "Debugging"],
   },
 ];
 
@@ -248,8 +236,9 @@ const CodingProfile = [
     ],
   },
   {
-    // Add `username`, `link` and `problem` here to show them on the card.
     name: "CodeChef",
+    username: "zany_hyena_73",
+    link: "https://www.codechef.com/users/zany_hyena_73",
     image: codechef,
     achievements: [
       {
@@ -661,25 +650,6 @@ const projects = [
     source_code_link: "https://github.com/ayushi48/Password-genertor-by-ak",
   },
 
-  // 10
-  {
-    name: "Project Coming Soon",
-    type: "web",
-    category: "LANDING PAGE",
-    description:
-      "Animated launch page for an AI platform, with animated typography, a countdown timer and a project preview carousel.",
-    tags: [
-      { name: "React", color: "blue-text-gradient" },
-      { name: "Typed.js", color: "green-text-gradient" },
-    ],
-    link: "https://projectcomingsoon-sigma.vercel.app/",
-    status: "complete",
-    item: [
-      { id: 1, img: projectComingSoon },
-    ],
-    source_code_link: "https://github.com/ayushi48/projectcomingsoon",
-  },
-
   // ── AI / ML / DL Projects ─────────────────────────────────
 
   // ML 1
@@ -897,4 +867,4 @@ const educationData = [
   },
 ];
 
-export { highlights, services, technologies, experiences, CodingProfile, MyclickPhoto, projects, Achievements, cloud ,educationData,certificationsData};
+export { skillGroups, highlights, services, techStack, experiences, CodingProfile, MyclickPhoto, projects, Achievements, educationData, certificationsData };

@@ -50,7 +50,7 @@ const Navbar = () => {
           </Link>
 
           {/* ── Desktop nav ── */}
-          <ul className="list-none hidden lg:flex flex-row gap-3 items-center">
+          <ul className="list-none hidden min-[1150px]:flex flex-row gap-3 items-center">
             {navLinks.map((nav) => (
               <li key={nav.id}>
                 <a
@@ -68,7 +68,7 @@ const Navbar = () => {
           </ul>
 
           {/* ── Mobile menu ── */}
-          <div className="lg:hidden flex flex-1 justify-end items-center">
+          <div className="min-[1150px]:hidden flex flex-1 justify-end items-center">
             <button
               type="button"
               onClick={() => setToggle(!toggle)}
@@ -78,7 +78,7 @@ const Navbar = () => {
               <img src={toggle ? close : menu} alt="menu" className="w-[28px] h-[28px] object-contain" />
             </button>
 
-            <div className={`${toggle ? "flex" : "hidden"} mobile-menu`}>
+            <div className={`${toggle ? "flex" : "hidden"} mobile-menu max-h-[calc(100vh-80px)] overflow-y-auto`}>
               <ul className="list-none flex justify-end items-start flex-1 flex-col gap-3">
                 {navLinks.map((nav) => (
                   <li key={nav.id}>

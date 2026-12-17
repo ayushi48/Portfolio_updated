@@ -1,16 +1,17 @@
 import Tilt from "react-parallax-tilt";
 import { Download } from "lucide-react";
 
+import avatar from "../assets/avatar.jpg";
 import { services, profile } from "../constants";
-import { SectionWrapper } from "../hoc";
-import { GlassCard, Reveal, SectionHeading, SocialLinks, Tag } from "./ui";
+import { Screen, SectionWrapper } from "../hoc";
+import { Colorful, GlassCard, Reveal, SectionHeading, SocialLinks, Tag } from "./ui";
 
 const KEY_SKILLS = [
   "React", "Tailwind CSS", "JavaScript", "HTML", "CSS", "Node.js", "REST APIs",
   "MongoDB", "Git", "Responsive Web Design", "UI/UX Design Principles",
 ];
 
-const Hl = ({ children }) => <span className="text-highlight">{children}</span>;
+const Hl = ({ children }) => <>{children}</>;
 
 const ServiceCard = ({ index, title, icon, badge }) => (
   <Reveal delay={index * 0.08} className="h-full">
@@ -32,11 +33,12 @@ const ServiceCard = ({ index, title, icon, badge }) => (
 
 const About = () => (
   <>
-    <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1fr)_340px]">
+    <Screen>
+    <SectionHeading eyebrow="Introduction" title="Behind the Screen." />
+    <div className="mt-8 grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_340px]">
       <div>
-        <SectionHeading eyebrow="Introduction" title="Behind the Screen." />
-
-        <Reveal delay={0.1} className="mt-5 space-y-4 text-[16px] leading-[1.8] text-muted sm:text-[17px]">
+        <Reveal delay={0.1} className="about-text space-y-4 text-[16px] leading-[1.8] text-muted sm:text-[17px]">
+        <Colorful>
           <p>
             Hi, I'm <Hl>Ayushi Kumari</Hl> — a <Hl>passionate full-stack web developer</Hl> and a
             final-year Electronics and Communication Engineering student at <Hl>BIT Mesra</Hl>. I
@@ -57,6 +59,7 @@ const About = () => (
             creativity, and continuous learning, I strive to solve real-world problems through
             thoughtful and impactful code.
           </p>
+        </Colorful>
         </Reveal>
 
         <Reveal delay={0.15} className="mt-5">
@@ -77,7 +80,7 @@ const About = () => (
       <Reveal delay={0.15} className="hidden lg:block">
         <div className="rounded-[26px] p-[3px] shadow-[0_0_50px_rgba(145,94,255,0.45)]" style={{ background: "var(--grad-brand)" }}>
           <img
-            src="https://res.cloudinary.com/dyjgl5yrr/image/upload/f_auto,q_auto,w_700/v1766236807/Gemini_Generated_Image_3yjw2g3yjw2g3yjw_aizvis.png"
+            src={avatar}
             alt="Portrait of Ayushi"
             className="w-full select-none rounded-[23px] object-cover"
           />
@@ -85,12 +88,17 @@ const About = () => (
       </Reveal>
     </div>
 
-    <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    </Screen>
+
+    <Screen>
+    <SectionHeading eyebrow="My roles" title="What I Do" className="mt-12 lg:mt-0" />
+    <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
       {services.map((service, index) => (
         <ServiceCard key={service.title} index={index} {...service} />
       ))}
     </div>
+    </Screen>
   </>
 );
 
-export default SectionWrapper(About, "about");
+export default SectionWrapper(About, "about", { split: true });

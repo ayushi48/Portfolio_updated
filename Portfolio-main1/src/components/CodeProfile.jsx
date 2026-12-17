@@ -3,8 +3,8 @@ import { Braces, ChevronDown, FileCode2, GitBranch } from "lucide-react";
 
 import { SectionWrapper } from "../hoc";
 import {
-  Achievements, CodingProfile, certificationsData, cloud, educationData,
-  experiences, features, highlights, profile, projects, services, technologies,
+  Achievements, CodingProfile, certificationsData, educationData,
+  experiences, features, highlights, profile, projects, services, skillGroups, techStack,
 } from "../constants";
 import { Reveal, SectionHeading } from "./ui";
 
@@ -40,8 +40,10 @@ const FILES = [
     name: "skills.js",
     variable: "skills",
     data: {
-      languagesAndFrameworks: technologies.map((tech) => tech.name),
-      databaseAndTools: cloud.map((tech) => tech.name),
+      ...Object.fromEntries(
+        techStack.map(({ id, items }) => [id, items.map((tech) => tech.name)]),
+      ),
+      coreSubjects: skillGroups[0].items,
     },
   },
   {
